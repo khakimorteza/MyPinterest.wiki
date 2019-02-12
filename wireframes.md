@@ -8,5 +8,10 @@ sign up
 # Display single image
 ![](https://github.com/khakimorteza/MyPinterest/blob/master/Wireframes/MyPinterest.png)
 # Create a board
-if there is no board to select
+if you want create new boarad
 ![](https://github.com/khakimorteza/MyPinterest/blob/master/Wireframes/MyPinterest%20(4).png)
+ select existing board
+![](https://github.com/khakimorteza/MyPinterest/blob/master/Wireframes/MyPinterest%20(5).png)
+# User profile page
+![](https://github.com/khakimorteza/MyPinterest/blob/master/Wireframes/MyPinterest%20(6).png)
+
