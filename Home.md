@@ -1,4 +1,4 @@
 Welcome to the MyPinterest wiki!
 
-* [MVP LIST](https://github.com/khakimorteza/MyPinterest/wiki/MVP)
+* [MVP LIST](https://github.com/khakimorteza/MyPinterest/wiki/mvp-list)
 * [routes](https://github.com/khakimorteza/MyPinterest/wiki/routes)
