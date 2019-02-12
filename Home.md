@@ -3,5 +3,6 @@ Welcome to the MyPinterest wiki!
 * [MVP LIST](https://github.com/khakimorteza/MyPinterest/wiki/mvp-list)
 * [routes](https://github.com/khakimorteza/MyPinterest/wiki/routes)
 * [schema](https://github.com/khakimorteza/MyPinterest/wiki/schema)
+* [sample state](https://github.com/khakimorteza/MyPinterest/wiki/sample-state)
 * [wireframs](https://github.com/khakimorteza/MyPinterest/wiki/wireframes)
 
