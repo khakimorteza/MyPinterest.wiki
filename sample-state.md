@@ -1,6 +1,6 @@
 # sample state
 ```
-* state = {
+ state = {
   users: {
      1: {
      id: 1,
