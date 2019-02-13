@@ -4,14 +4,12 @@
   users: {
      1: {
      id: 1,
-     name: Morteza,
-     username: Khaki,
+     username: moreteza Khaki,
      email: morteza@pursuit.org
      },
      2: {
      id: 2,
-     name: Shima,
-     username: Yekya,
+     username: Shima Yekya,
      email: shima@gmail.com
      }
    },
