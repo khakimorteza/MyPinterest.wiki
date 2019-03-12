@@ -1,6 +1,6 @@
 # Landing
 login
-![](https://github.com/khakimorteza/MyPinterest/blob/master/Wireframes/MyPinterest%20(0).png)
+![](https://github.com/khakimorteza/MyPinterest/blob/master/docs/Wireframes/MyPinterest%20(0).png)
 sign up
 ![](https://github.com/khakimorteza/MyPinterest/blob/master/Wireframes/MyPinterest%20(1).png)
 # Homepage
